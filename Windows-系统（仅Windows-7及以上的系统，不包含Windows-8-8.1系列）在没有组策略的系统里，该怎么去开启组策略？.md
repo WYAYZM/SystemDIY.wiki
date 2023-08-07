@@ -15,5 +15,3 @@ dir /b C:\Windows\servicing\Packages\Microsoft-Windows-GroupPolicy-ClientTools-P
 for /f %%i in ('findstr /i . List.txt 2^>nul') do dism /online /norestart /add-package:"C:\Windows\servicing\Packages\%%i"
 
 pause
-
-2.
